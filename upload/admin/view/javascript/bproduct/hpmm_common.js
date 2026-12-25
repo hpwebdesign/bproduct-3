@@ -170,7 +170,7 @@ var bpUploader = (function() {
 		var language_id = typeof $element.data('language') !== 'undefined' ? $element.data('language') : 0;
 		var product_id = typeof $element.data('productid') !== 'undefined' ? $element.data('productid') : 0;
 		var product_seo = $('#slug-result' + language_id).length ? $('#slug-result' + language_id).val() : '';
-		var directory = localStorage.getItem('lastFolder') ? '&directory=' + encodeURIComponent(localStorage.getItem('lastFolder')) : '';
+		var directory = localStorage.getItem('lastFolder') ? '&directory=' + localStorage.getItem('lastFolder') : '';
 
 		return {
 			product_id: product_id,
@@ -301,7 +301,7 @@ var bpUploader = (function() {
 		}
 
 		try {
-			directory = localStorage.getItem('lastFolder') ? '&directory=' + encodeURIComponent(localStorage.getItem('lastFolder')) : '';
+			directory = localStorage.getItem('lastFolder') ? '&directory=' + localStorage.getItem('lastFolder') : '';
 		} catch (e) {
 			directory = '';
 		}
